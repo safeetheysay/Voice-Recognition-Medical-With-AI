@@ -13,7 +13,6 @@ SAMPLE_RATE = 16000
 AUDIO_QUEUE = queue.Queue()
 BASE_DIR = Path(__file__).resolve().parent
 
-# Replace this starter list with your pharmacy catalog (CSV/DB) later.
 CANONICAL_MEDICINES = [
     "paracetamol",
     "dolo 650",
@@ -27,7 +26,6 @@ CANONICAL_MEDICINES = [
     "ibuprofen",
 ]
 
-# Common pronunciation/spelling variants.
 MEDICINE_ALIASES = {
     "dolo": "dolo 650",
     "dolo six fifty": "dolo 650",
